@@ -1,0 +1,7 @@
+{
+  "start_poem": "<|startofpoem|>",
+  "end_poem": "<|endofpoem|>",
+  "topic": "<|topic|>",
+  "continue": "<|continue|>",
+  "pad": "<|pad|>"
+}
